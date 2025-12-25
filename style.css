@@ -1,0 +1,28 @@
+body {
+  background: #a855f7;
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quote-box {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+button {
+  padding: 10px;
+  background: #9333ea;
+  color: white;
+  border: none;
+}
+
+#quote {
+  margin-top: 20px;
+  font-style: italic;
+}
